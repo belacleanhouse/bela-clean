@@ -13,7 +13,6 @@
   --hdr:rgba(250,246,236,.92);
   --shadow:0 6px 18px rgba(47,74,43,.07);
   --glow1:rgba(168,200,130,.35); --glow2:rgba(221,233,204,.7);
-  --logo-bg:transparent; --logo-pad:0px;
   --box-bg:#2F4A2B; --box-txt:#FFFDF7; --box-mut:#E3DCC4;
   --serif:"Playfair Display",Georgia,serif;
   --sans:"Nunito","Segoe UI",system-ui,sans-serif;
@@ -30,7 +29,6 @@
   --hdr:rgba(16,24,16,.9);
   --shadow:0 6px 22px rgba(0,0,0,.35);
   --glow1:rgba(79,122,63,.28); --glow2:rgba(47,74,43,.35);
-  --logo-bg:#FAF6EC; --logo-pad:5px;
   --box-bg:#1F3321; --box-txt:#F0F5E6; --box-mut:#C5D2BB;
   color-scheme:dark;
 }
@@ -67,11 +65,14 @@ header{
 }
 header.scrolled{padding-top:8px;padding-bottom:8px;box-shadow:0 4px 18px rgba(0,0,0,.08)}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
-.brand img,.foot-logo{background:var(--logo-bg);padding:var(--logo-pad);border-radius:12px}
 .brand img{height:46px;width:auto;display:block;transition:height .3s var(--ease)}
 header.scrolled .brand img{height:38px}
 .brand b{font-family:var(--serif);color:var(--leaf-txt);letter-spacing:.08em;font-size:1.1rem}
 .foot-logo{height:56px;width:auto;margin:0 auto 6px;display:block}
+/* Logo por tema: versão clara (traço verde-escuro) e versão escura (verde claro), sem caixa de fundo */
+img.logo-d{display:none}
+[data-theme="dark"] img.logo-l{display:none}
+[data-theme="dark"] img.logo-d{display:block}
 @media(max-width:480px){.brand b{font-size:.95rem}.brand img{height:40px}}
 
 .nav{display:flex;gap:20px;align-items:center}
