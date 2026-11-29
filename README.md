@@ -52,6 +52,10 @@ Abra http://localhost:8080.
 
 Importe o repositório como projeto estático (sem build command, sem output directory). O `vercel.json` já define headers e cache.
 
+## Instagram
+
+O perfil `https://www.instagram.com/belacleanhouse/` aparece no rodapé (`.social-link`) e no `sameAs` do JSON-LD, ambos em `index.html`. Se o perfil mudar, altere nos dois lugares.
+
 ## Ao definir o domínio definitivo
 
 Troque `https://bela-clean.vercel.app` em: `index.html` (canonical, Open Graph, Twitter, JSON-LD), `robots.txt` e `sitemap.xml`.

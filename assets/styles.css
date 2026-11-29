@@ -166,6 +166,9 @@ h3{color:var(--head)}
 
 footer{padding:40px clamp(18px,6vw,90px);background:var(--bg2);border-top:1px solid var(--line);font-size:.85rem;color:var(--mut);text-align:center;display:flex;flex-direction:column;gap:8px}
 footer .small{font-size:.78rem}
+.social-link{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:999px;color:var(--leaf-txt);font-weight:700;text-decoration:none;transition:background .2s,color .2s}
+.social-link svg{flex-shrink:0;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.social-link:hover{background:var(--leaf-lt);color:var(--head)}
 
 /* Palmeiras decorativas (balanço contínuo via --rot) */
 /* Sombras botânicas (palmeiras). z-index 1: ficam ACIMA dos fundos/ondas das seções
